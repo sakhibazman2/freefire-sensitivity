@@ -6,6 +6,7 @@
     <title>FF Sensitivity Generator</title>
     <link rel="stylesheet" href="style.css">
 </head>
+  <link rel="manifest" href="https://sakhibazman2.github.io/freefire-sensitivity/manifest.json">
 
 <body>
 
@@ -89,4 +90,11 @@
 <script src="script.js"></script>
 
 </body>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+  </script>
 </html>
