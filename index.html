@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF Sensitivity Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔥 FREE FIRE</h1>
+    <h2>SENSITIVITY GENERATOR</h2>
+
+    <div class="card">
+
+        <label>Select Mobile Brand</label>
+
+        <select id="brand">
+            <option value="">Select Brand</option>
+            <option>Realme</option>
+            <option>Redmi</option>
+            <option>POCO</option>
+            <option>Samsung</option>
+            <option>Vivo</option>
+            <option>OPPO</option>
+            <option>OnePlus</option>
+            <option>iQOO</option>
+            <option>Infinix</option>
+            <option>Tecno</option>
+            <option>Motorola</option>
+          <option>Nothing</option>
+<option>HONOR</option>
+<option>Huawei</option>
+<option>ASUS</option>
+            <option>Other</option>
+        </select>
+
+        <label>Search Your Mobile Model</label>
+
+        <input
+            type="text"
+            id="model"
+            list="modelList"
+            placeholder="Type your phone model..."
+        >
+
+        <datalist id="modelList"></datalist>
+<label>Select RAM</label>
+<select id="ram">
+    <option value="3">3 GB RAM</option>
+    <option value="4">4 GB RAM</option>
+    <option value="6" selected>6 GB RAM</option>
+    <option value="8">8 GB RAM</option>
+    <option value="12">12 GB RAM</option>
+    <option value="16">16 GB RAM</option>
+</select>
+
+<label>Select FPS</label>
+<select id="fps">
+    <option value="30">30 FPS</option>
+    <option value="60" selected>60 FPS</option>
+    <option value="90">90 FPS</option>
+    <option value="120">120 FPS</option>
+</select>
+
+<label>Select Gameplay Style</label>
+<select id="style">
+    <option value="onetap">One Tap Headshot</option>
+    <option value="drag">Drag Headshot</option>
+    <option value="balanced">Balanced Gameplay</option>
+</select>
+      
+        <button onclick="generateSensitivity()">
+            GENERATE MY SENSITIVITY 🎯
+        </button>
+
+    </div>
+
+    <div id="result">
+        <h2>YOUR SETTINGS</h2>
+        <p>Select your phone to get started.</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
